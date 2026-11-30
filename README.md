@@ -6,7 +6,7 @@ istatistiksel analiz betiklerini** içerir. Makalede raporlanan her sayısal
 değer, buradaki betiklerin ham veri üzerinde çalıştırılmasıyla yeniden
 üretilebilir.
 
-> **Makale sürümü:** `v1.0-paper` etiketi. Makaledeki değerleri yinelemek için
+> **Makale sürümü:** `v1.1-paper` etiketi. Makaledeki değerleri yinelemek için
 > `main` dalını değil bu etiketi kullanın.
 
 ## Çalışmanın özeti
