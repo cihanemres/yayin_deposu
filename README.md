@@ -144,3 +144,6 @@ Protokolün alt bileşeni olan `humanizer` skill'i üçüncü tarafa aittir
 (https://github.com/blader/humanizer, MIT). `ekler/EK_B1_HUMANIZER_SKILL.md`,
 üretim tarihinde geçerli olan sürümün (v2.8.2, commit `1b48564`) birebir
 kopyasıdır ve yazarına atıfla MIT lisansı altında çoğaltılmıştır.
+
+python analiz_alt_kume.py → sonuclar/alt_kume_egitim.json (ESM 1, Tablo S6)
+
