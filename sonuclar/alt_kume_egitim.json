@@ -1,0 +1,389 @@
+{
+ "n": {
+  "TUR_all": 50,
+  "TUR_edu_journal": 26,
+  "TUR_other_journal": 24,
+  "TUR_edu_topic": 49,
+  "ENG_all": 50
+ },
+ "edu_journals": [
+  "Abant İzzet Baysal Üniversitesi Eğitim Fakültesi Dergisi",
+  "Ahi Evran Üniversitesi Kırşehir Eğitim Fakültesi Dergisi",
+  "Ana Dili Eğitimi Dergisi",
+  "Anadolu Journal of Educational Sciences International ",
+  "Atatürk Üniversitesi Kazım Karabekir Eğitim Fakültesi Dergisi",
+  "Buca Eğitim Fakültesi Dergisi",
+  "Ege Eğitim Dergisi",
+  "Erzincan Üniversitesi Eğitim Fakültesi Dergisi",
+  "Eğitim Teknolojisi Kuram ve Uygulama",
+  "Gazi Eğitim Fakültesi Dergisi",
+  "Mehmet Akif Ersoy Üniversitesi Eğitim Fakültesi Dergisi",
+  "Milli Eğitim",
+  "Ondokuz Mayıs Üniversitesi Eğitim Fakültesi Dergisi",
+  "Türk Eğitim Bilimleri Dergisi",
+  "Yükseköğretim Dergisi",
+  "İnönü Üniversitesi Eğitim Fakültesi Dergisi"
+ ],
+ "tools": {
+  "GPTZero": {
+   "fpr": {
+    "TUR_all": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ]
+    },
+    "TUR_edu_journal": {
+     "k": 0,
+     "n": 26,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.1287289218592153
+     ]
+    },
+    "TUR_other_journal": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0,
+     "ci": [
+      1.3877787807814457e-17,
+      0.13797620467498017
+     ]
+    },
+    "TUR_edu_topic": {
+     "k": 0,
+     "n": 49,
+     "rate": 0.0,
+     "ci": [
+      6.938893903907228e-18,
+      0.07269781922049637
+     ]
+    },
+    "ENG_all": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ]
+    }
+   },
+   "median_score": {
+    "TUR_all": 0.05,
+    "TUR_edu_journal": 0.05,
+    "TUR_other_journal": 0.05,
+    "TUR_edu_topic": 0.05,
+    "ENG_all": 0.0
+   },
+   "fisher_eduTUR_vs_ENG": 1.0,
+   "fisher_eduTUR_vs_otherTUR": 1.0,
+   "fisher_topicTUR_vs_ENG": 1.0,
+   "mw_eduTUR_vs_ENG": 3.219916567183424e-08
+  },
+  "ZeroGPT": {
+   "fpr": {
+    "TUR_all": {
+     "k": 45,
+     "n": 50,
+     "rate": 0.9,
+     "ci": [
+      0.7863976856252035,
+      0.9565242350681096
+     ]
+    },
+    "TUR_edu_journal": {
+     "k": 25,
+     "n": 26,
+     "rate": 0.9615384615384616,
+     "ci": [
+      0.8110722109696524,
+      0.9931780150064564
+     ]
+    },
+    "TUR_other_journal": {
+     "k": 20,
+     "n": 24,
+     "rate": 0.8333333333333334,
+     "ci": [
+      0.6414692935030095,
+      0.9332132367136705
+     ]
+    },
+    "TUR_edu_topic": {
+     "k": 44,
+     "n": 49,
+     "rate": 0.8979591836734694,
+     "ci": [
+      0.7824363845080409,
+      0.9556204532552373
+     ]
+    },
+    "ENG_all": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ]
+    }
+   },
+   "median_score": {
+    "TUR_all": 100.0,
+    "TUR_edu_journal": 100.0,
+    "TUR_other_journal": 100.0,
+    "TUR_edu_topic": 100.0,
+    "ENG_all": 0.0
+   },
+   "fisher_eduTUR_vs_ENG": 3.317712576128693e-19,
+   "fisher_eduTUR_vs_otherTUR": 0.1815023881893183,
+   "fisher_topicTUR_vs_ENG": 6.896054395288455e-23,
+   "mw_eduTUR_vs_ENG": 2.8980600596632e-15
+  },
+  "Copyleaks": {
+   "fpr": {
+    "TUR_all": {
+     "k": 6,
+     "n": 30,
+     "rate": 0.2,
+     "ci": [
+      0.0950510717728987,
+      0.3730569641314825
+     ]
+    },
+    "TUR_edu_journal": {
+     "k": 1,
+     "n": 16,
+     "rate": 0.0625,
+     "ci": [
+      0.01111934476464252,
+      0.28328737570298945
+     ]
+    },
+    "TUR_other_journal": {
+     "k": 5,
+     "n": 14,
+     "rate": 0.35714285714285715,
+     "ci": [
+      0.1634473175355414,
+      0.612355768960926
+     ]
+    },
+    "TUR_edu_topic": {
+     "k": 6,
+     "n": 30,
+     "rate": 0.2,
+     "ci": [
+      0.0950510717728987,
+      0.3730569641314825
+     ]
+    },
+    "ENG_all": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.1936076805344365
+     ]
+    }
+   },
+   "median_score": {
+    "TUR_all": 0.0,
+    "TUR_edu_journal": 0.0,
+    "TUR_other_journal": 0.0,
+    "TUR_edu_topic": 0.0,
+    "ENG_all": 0.0
+   },
+   "fisher_eduTUR_vs_ENG": 1.0,
+   "fisher_eduTUR_vs_otherTUR": 0.07249042145593868,
+   "fisher_topicTUR_vs_ENG": 0.07823605858082663,
+   "mw_eduTUR_vs_ENG": 0.34850142376108484
+  },
+  "Sapling": {
+   "fpr": {
+    "TUR_all": {
+     "k": 36,
+     "n": 50,
+     "rate": 0.72,
+     "ci": [
+      0.5833487630404344,
+      0.8252582933408878
+     ]
+    },
+    "TUR_edu_journal": {
+     "k": 21,
+     "n": 26,
+     "rate": 0.8076923076923077,
+     "ci": [
+      0.6212374288068301,
+      0.9149293885105758
+     ]
+    },
+    "TUR_other_journal": {
+     "k": 15,
+     "n": 24,
+     "rate": 0.625,
+     "ci": [
+      0.42709962442674276,
+      0.7884063244045122
+     ]
+    },
+    "TUR_edu_topic": {
+     "k": 35,
+     "n": 49,
+     "rate": 0.7142857142857143,
+     "ci": [
+      0.575911164922199,
+      0.8215040554118739
+     ]
+    },
+    "ENG_all": {
+     "k": 22,
+     "n": 50,
+     "rate": 0.44,
+     "ci": [
+      0.3116219921125717,
+      0.5769397197834315
+     ]
+    }
+   },
+   "median_score": {
+    "TUR_all": 93.99,
+    "TUR_edu_journal": 97.16,
+    "TUR_other_journal": 84.5,
+    "TUR_edu_topic": 93.87,
+    "ENG_all": 31.28
+   },
+   "fisher_eduTUR_vs_ENG": 0.003116478074858874,
+   "fisher_eduTUR_vs_otherTUR": 0.21087597553124157,
+   "fisher_topicTUR_vs_ENG": 0.00808213354193572,
+   "mw_eduTUR_vs_ENG": 0.018293778189494778
+  },
+  "Originality_ai": {
+   "fpr": {
+    "TUR_all": {
+     "k": 5,
+     "n": 50,
+     "rate": 0.1,
+     "ci": [
+      0.04347576493189041,
+      0.21360231437479654
+     ]
+    },
+    "TUR_edu_journal": {
+     "k": 3,
+     "n": 26,
+     "rate": 0.11538461538461539,
+     "ci": [
+      0.04003244623610615,
+      0.2897590321171364
+     ]
+    },
+    "TUR_other_journal": {
+     "k": 2,
+     "n": 24,
+     "rate": 0.08333333333333333,
+     "ci": [
+      0.023158815297043306,
+      0.25848802193210685
+     ]
+    },
+    "TUR_edu_topic": {
+     "k": 5,
+     "n": 49,
+     "rate": 0.10204081632653061,
+     "ci": [
+      0.04437954674476266,
+      0.21756361549195893
+     ]
+    },
+    "ENG_all": {
+     "k": 5,
+     "n": 50,
+     "rate": 0.1,
+     "ci": [
+      0.04347576493189041,
+      0.21360231437479654
+     ]
+    }
+   },
+   "median_score": {
+    "TUR_all": 15.45,
+    "TUR_edu_journal": 19.16,
+    "TUR_other_journal": 13.29,
+    "TUR_edu_topic": 15.45,
+    "ENG_all": 0.23
+   },
+   "fisher_eduTUR_vs_ENG": 1.0,
+   "fisher_eduTUR_vs_otherTUR": 1.0,
+   "fisher_topicTUR_vs_ENG": 1.0,
+   "mw_eduTUR_vs_ENG": 1.0120193304433979e-06
+  },
+  "Pangram": {
+   "fpr": {
+    "TUR_all": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ]
+    },
+    "TUR_edu_journal": {
+     "k": 0,
+     "n": 26,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.1287289218592153
+     ]
+    },
+    "TUR_other_journal": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0,
+     "ci": [
+      1.3877787807814457e-17,
+      0.13797620467498017
+     ]
+    },
+    "TUR_edu_topic": {
+     "k": 0,
+     "n": 49,
+     "rate": 0.0,
+     "ci": [
+      6.938893903907228e-18,
+      0.07269781922049637
+     ]
+    },
+    "ENG_all": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ]
+    }
+   },
+   "median_score": {
+    "TUR_all": 0.0,
+    "TUR_edu_journal": 0.0,
+    "TUR_other_journal": 0.0,
+    "TUR_edu_topic": 0.0,
+    "ENG_all": 0.0
+   },
+   "fisher_eduTUR_vs_ENG": 1.0,
+   "fisher_eduTUR_vs_otherTUR": 1.0,
+   "fisher_topicTUR_vs_ENG": 1.0,
+   "mw_eduTUR_vs_ENG": NaN
+  }
+ }
+}
